@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="info" content="This cv html markup is generated with ai tool" />
+    <title>Nur Hosain | Senior Full Stack Engineer</title>
+
+    <style>
+      @page {
+        size: A4;
+        margin: 12mm;
+      }
+
+      :root {
+        --navy: #172c42;
+        --teal: #16818a;
+        --text: #293747;
+        --muted: #5d6c7a;
+        --line: #dce5e9;
+        --sidebar: #f2f6f7;
+        --p-size: 14px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 30px;
+        background: #e9edf1;
+        font-family: Arial, Helvetica, sans-serif;
+        color: var(--text);
+        line-height: 1.5;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .cv {
+        width: 270mm;
+        max-width: 100%;
+        min-height: 297mm;
+        margin: auto;
+        background: white;
+        display: grid;
+        grid-template-columns: 68% 32%;
+        box-shadow: 0 8px 35px rgba(20, 35, 50, 0.12);
+      }
+
+      /* MAIN COLUMN */
+
+      .main {
+        padding: 13mm 10mm 15mm 14mm;
+        min-width: 0;
+      }
+
+      .header {
+        border-bottom: 2px solid var(--line);
+        padding-bottom: 17px;
+        margin-bottom: 23px;
+      }
+
+      .name {
+        font-size: 31px;
+        line-height: 1.15;
+        font-weight: 800;
+        letter-spacing: 1.2px;
+        color: var(--navy);
+        margin: 0;
+      }
+
+      .role {
+        margin-top: 7px;
+        color: var(--teal);
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 2px;
+      }
+
+      .contact {
+        margin-top: 12px;
+        font-size: var(--p-size);
+        color: var(--muted);
+        line-height: 1.9;
+        overflow-wrap: anywhere;
+      }
+
+      .contact a,
+      .sidebar a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .section {
+        margin-top: 23px;
+      }
+
+      .section-title {
+        color: var(--navy);
+        font-size: 14px;
+        font-weight: 800;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        margin: 0 0 13px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .section-title::after {
+        content: "";
+        height: 1px;
+        background: var(--line);
+        flex: 1;
+      }
+
+      .about {
+        font-size: var(--p-size);
+        line-height: 1.75;
+        color: #526171;
+        margin: 0;
+      }
+
+      .job {
+        margin-bottom: 19px;
+        break-inside: avoid;
+      }
+
+      .job-heading {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 8px;
+      }
+
+      .job-title {
+        font-size: var(--p-size);
+        font-weight: 700;
+        color: #1d344b;
+        margin: 0;
+      }
+
+      .job-date {
+        color: var(--teal);
+        font-size: var(--p-size);
+        font-weight: 700;
+        white-space: nowrap;
+      }
+
+      .company {
+        color: #657587;
+        font-size: var(--p-size);
+        font-weight: 600;
+        margin: 3px 0 7px;
+      }
+
+      ul {
+        padding-left: 16px;
+        margin: 5px 0 0;
+      }
+
+      li {
+        font-size: var(--p-size);
+        line-height: 1.6;
+        color: #526171;
+        margin-bottom: 4px;
+      }
+
+      .project {
+        margin-bottom: 17px;
+        break-inside: avoid;
+      }
+
+      .project-title {
+        font-size: var(--p-size);
+        line-height: 1.5;
+        font-weight: 700;
+        color: #1d344b;
+        margin: 0 0 4px;
+      }
+
+      .project-title a {
+        color: var(--teal);
+        text-decoration: none;
+        font-size: var(--p-size);
+        font-weight: 600;
+      }
+
+      .private-label {
+        color: var(--teal);
+        font-size: var(--p-size);
+        font-weight: 600;
+      }
+
+      /* SIDEBAR */
+
+      .sidebar {
+        background: var(--sidebar);
+        padding: 15mm 9mm 14mm;
+        border-left: 1px solid #e4ebee;
+        min-width: 0;
+      }
+
+      .side-section {
+        margin-bottom: 27px;
+        break-inside: avoid;
+      }
+
+      .side-title {
+        font-size: var(--p-size);
+        font-weight: 800;
+        color: var(--navy);
+        letter-spacing: 1.3px;
+        text-transform: uppercase;
+        padding-bottom: 8px;
+        border-bottom: 2px solid var(--teal);
+        margin: 0 0 14px;
+      }
+
+      .skill {
+        margin-bottom: 13px;
+      }
+
+      .skill-name {
+        font-size: var(--p-size);
+        font-weight: 700;
+        color: #1d344b;
+        margin-bottom: 3px;
+      }
+
+      .skill-value {
+        font-size: var(--p-size);
+        color: #5d6c7a;
+        line-height: 1.65;
+        overflow-wrap: anywhere;
+      }
+
+      .education-item {
+        margin-bottom: 15px;
+      }
+
+      .education-name {
+        font-size: var(--p-size);
+        font-weight: 700;
+        color: #1d344b;
+        line-height: 1.5;
+      }
+
+      .education-detail {
+        font-size: var(--p-size);
+        color: #657587;
+        margin-top: 3px;
+        line-height: 1.6;
+      }
+
+      .extra {
+        font-size: var(--p-size);
+        line-height: 1.9;
+        color: #5d6c7a;
+      }
+
+      /* PRINT */
+
+      @media print {
+        body {
+          padding: 0;
+          background: white;
+        }
+
+        .cv {
+          width: 100%;
+          max-width: none;
+          margin: 0;
+          box-shadow: none;
+        }
+
+        a {
+          color: inherit;
+        }
+
+        .job,
+        .project,
+        .side-section {
+          break-inside: avoid;
+        }
+      }
+
+      /* RESPONSIVE */
+
+      @media screen and (max-width: 850px) {
+        body {
+          padding: 0;
+        }
+
+        .cv {
+          width: 100%;
+          grid-template-columns: 1fr;
+        }
+
+        .main,
+        .sidebar {
+          padding: 28px;
+        }
+
+        .sidebar {
+          border-left: none;
+          border-top: 1px solid var(--line);
+        }
+
+        .job-heading {
+          flex-wrap: wrap;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="cv">
+      <!-- MAIN CONTENT -->
+
+      <main class="main">
+        <header class="header">
+          <h1 class="name">NUR HOSAIN</h1>
+          <div class="role">SENIOR FULL STACK ENGINEER</div>
+
+          <div class="contact">
+            Dhaka, Bangladesh &nbsp; | &nbsp;
+            <a href="tel:+8801534339209"> 01534339209 </a> &nbsp; | &nbsp;
+            <a href="mailto:omithasan005@gmail.com"> omithasan005@gmail.com </a>
+            &nbsp; | &nbsp;
+            <a
+              href="https://www.linkedin.com/in/nur-hosain-00687334a"
+              target="_blank"
+            >
+              LinkedIn
+            </a>
+            &nbsp; | &nbsp;
+            <a href="https://github.com/menurhosain" target="_blank">
+              GitHub
+            </a>
+          </div>
+        </header>
+
+        <!-- ABOUT ME -->
+
+        <section class="section">
+          <h2 class="section-title">About Me</h2>
+
+          <p class="about">
+            Senior Full Stack Engineer with strong expertise in designing,
+            developing, and maintaining scalable, production-grade software
+            applications. Experienced in PHP, JavaScript, TypeScript, and the
+            WordPress ecosystem, with a solid foundation in software
+            architecture, system design, and established design patterns.
+            Skilled in building robust backend services and RESTful APIs using
+            Node.js, working across relational and NoSQL databases, and
+            developing AI-powered applications, LLM integrations, automation
+            workflows, and Retrieval-Augmented Generation (RAG) systems. Also
+            experienced in blockchain development, including Solidity smart
+            contracts and NFT marketplace development. Focused on clean
+            architecture, maintainable code, performance optimization,
+            scalability, and solving complex engineering problems.
+          </p>
+        </section>
+
+        <!-- EXPERIENCE -->
+
+        <section class="section">
+          <h2 class="section-title">Professional Experience</h2>
+
+          <article class="job">
+            <div class="job-heading">
+              <h3 class="job-title">Senior Engineer</h3>
+              <span class="job-date">Nov 2025 – Present</span>
+            </div>
+
+            <div class="company">RSTheme · Codeless Technology BD</div>
+
+            <ul>
+              <li>
+                Develop WordPress themes, plugins, and custom software solutions
+                for diverse business requirements.
+              </li>
+              <li>
+                Lead AI-focused development initiatives, integrating LLM
+                capabilities and AI-powered features into existing products and
+                software systems.
+              </li>
+              <li>
+                Design and implement AI automation workflows to enhance product
+                capabilities and streamline business processes.
+              </li>
+              <li>
+                Build custom AI-powered solutions, backend services, REST APIs,
+                and application integrations.
+              </li>
+              <li>Develop AI-powered search and RAG solutions.</li>
+              <li>
+                Make architectural decisions, improve performance, and maintain
+                internal tooling and licensing infrastructure.
+              </li>
+              <li>
+                Contribute to code reviews, debugging, and technical
+                problem-solving across projects.
+              </li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <div class="job-heading">
+              <h3 class="job-title">Senior Engineer</h3>
+              <span class="job-date">2022 – Nov 2025</span>
+            </div>
+
+            <div class="company">Tophive</div>
+
+            <ul>
+              <li>
+                Led development of complex WordPress plugins, focusing on
+                scalable architecture and advanced functionality.
+              </li>
+              <li>
+                Primarily worked on an AI-powered SaaS plugin, integrating
+                multiple AI inference providers.
+              </li>
+              <li>
+                Developed AI integrations and features for content, code, chat,
+                and image-generation workflows.
+              </li>
+              <li>
+                Developed Solidity smart contracts and NFT marketplace
+                functionality, including blockchain wallet integrations.
+              </li>
+              <li>Integrated payment gateways, including PayPal and Stripe.</li>
+              <li>
+                Contributed to Laravel-based internal infrastructure for
+                licensing management and supporting services.
+              </li>
+            </ul>
+          </article>
+
+          <article class="job">
+            <div class="job-heading">
+              <h3 class="job-title">Junior / Mid-Level Web Developer</h3>
+              <span class="job-date">2020 – 2022</span>
+            </div>
+
+            <div class="company">Pixelean.com</div>
+
+            <ul>
+              <li>
+                Developed custom WordPress themes and plugins based on diverse
+                client requirements.
+              </li>
+              <li>
+                Built modern frontend applications and reusable templates using
+                React and Next.js.
+              </li>
+              <li>
+                Delivered custom web development solutions for freelance clients
+                across different industries.
+              </li>
+              <li>
+                Worked with Webflow and Shopify to develop and customize
+                websites for different business needs.
+              </li>
+              <li>
+                Implemented custom functionality, integrations, and responsive
+                frontend enhancements.
+              </li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- KEY PROJECTS -->
+
+        <section class="section">
+          <h2 class="section-title">Key Projects</h2>
+
+          <article class="project">
+            <h3 class="project-title">
+              UltimateAI – AI-Powered SaaS WordPress Plugin
+              <a
+                href="https://codecanyon.net/item/ultimateai-ai-enhanced-wordpress-plugin-with-saas-for-content-code-chat-and-image-generation/"
+              >
+                · CodeCanyon
+              </a>
+            </h3>
+
+            <ul>
+              <li>
+                Contributed to developing an AI-powered SaaS platform supporting
+                content, code, chat, and image generation.
+              </li>
+              <li>
+                Integrated multiple AI inference providers and developed
+                AI-powered productivity features.
+              </li>
+              <li>
+                Worked on subscription management, API integrations, and
+                extensible plugin architecture.
+              </li>
+            </ul>
+          </article>
+
+          <article class="project">
+            <h3 class="project-title">
+              Smart NFT – NFT Marketplace WordPress Plugin
+              <a
+                href="https://codecanyon.net/item/smart-nft-nft-marketplace-wordpress-plugin/"
+              >
+                · CodeCanyon
+              </a>
+            </h3>
+
+            <ul>
+              <li>
+                Developed blockchain-based NFT marketplace functionality using
+                Solidity smart contracts.
+              </li>
+              <li>
+                Worked on blockchain wallet integrations and marketplace-related
+                functionality.
+              </li>
+              <li>
+                Contributed to integrating payment systems and connecting
+                blockchain functionality with WordPress.
+              </li>
+            </ul>
+          </article>
+
+          <article class="project">
+            <h3 class="project-title">
+              CompactForm – Visual Form Builder for Contact Form 7
+              <a href="https://wordpress.org/plugins/compactform/">
+                · WordPress.org
+              </a>
+            </h3>
+
+            <ul>
+              <li>
+                Contributed to developing a visual drag-and-drop form builder
+                with advanced field configuration and customization.
+              </li>
+              <li>
+                Worked on form architecture, conditional logic, responsive
+                layouts, and extensible functionality.
+              </li>
+              <li>
+                Helped build integrations and advanced form-building
+                capabilities within the WordPress ecosystem.
+              </li>
+            </ul>
+          </article>
+
+          <article class="project">
+            <h3 class="project-title">
+              CompactChatbot – RAG-Based AI Support System
+              <span class="private-label">· Private Project</span>
+            </h3>
+
+            <ul>
+              <li>
+                Architected and developed an AI-powered customer support plugin
+                for WordPress using PHP and Retrieval-Augmented Generation
+                (RAG).
+              </li>
+              <li>
+                Implemented a custom vector storage and retrieval mechanism
+                using MySQL BLOB fields to store embedding vectors.
+              </li>
+              <li>
+                Built a memory-bounded, batch-based similarity search system
+                that processes up to 200 stored vectors per batch and calculates
+                cosine similarity in PHP.
+              </li>
+              <li>
+                Developed a hybrid retrieval pipeline combining semantic vector
+                similarity and keyword-based search to identify relevant
+                knowledge using Top-K ranking.
+              </li>
+              <li>
+                Integrated LLM providers to generate contextual responses based
+                on retrieved knowledge.
+              </li>
+              <li>
+                Implemented long-polling-based live chat and AI-assisted
+                conversation escalation to human support agents.
+              </li>
+            </ul>
+          </article>
+        </section>
+      </main>
+
+      <!-- SIDEBAR -->
+
+      <aside class="sidebar">
+        <!-- TECHNICAL SKILLS -->
+
+        <section class="side-section">
+          <h2 class="side-title">Technical Skills</h2>
+
+          <div class="skill">
+            <div class="skill-name">Programming Languages</div>
+            <div class="skill-value">
+              PHP, JavaScript, TypeScript, HTML5, CSS3
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-name">Frontend Development</div>
+            <div class="skill-value">React, Next.js, Vite, Webpack</div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-name">Backend Development</div>
+            <div class="skill-value">Node.js, REST APIs, WordPress</div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-name">CMS & Platforms</div>
+            <div class="skill-value">WordPress, Strapi</div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-name">Databases</div>
+            <div class="skill-value">MySQL, PostgreSQL, MongoDB, Redis</div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-name">AI Engineering</div>
+            <div class="skill-value">
+              LLM Integration, RAG Systems, AI Automation, AI-Powered
+              Applications
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-name">Testing & Quality Assurance</div>
+            <div class="skill-value">
+              PHPUnit, Jest, Playwright, Unit Testing, End-to-End Testing
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-name">DevOps & Infrastructure</div>
+            <div class="skill-value">
+              Linux, Docker, VPS Administration, Nginx, Git, GitHub Actions,
+              CI/CD
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-name">Blockchain Development</div>
+            <div class="skill-value">
+              Solidity, Smart Contracts, NFT Marketplace Development
+            </div>
+          </div>
+        </section>
+
+        <!-- EDUCATION -->
+
+        <section class="side-section">
+          <h2 class="side-title">Education</h2>
+
+          <div class="education-item">
+            <div class="education-name">Undergraduate Studies</div>
+            <div class="education-detail">
+              Accounting<br />
+              Completed through 3rd year · 2022
+            </div>
+          </div>
+
+          <div class="education-item">
+            <div class="education-name">Higher Secondary Certificate (HSC)</div>
+            <div class="education-detail">Accounting · 2018</div>
+          </div>
+
+          <div class="education-item">
+            <div class="education-name">Secondary School Certificate (SSC)</div>
+            <div class="education-detail">Accounting · 2016</div>
+          </div>
+        </section>
+
+        <!-- ADDITIONAL EXPERTISE -->
+
+        <section class="side-section">
+          <h2 class="side-title">Additional Expertise</h2>
+
+          <div class="extra">
+            Software Architecture<br />
+            System Design<br />
+            Design Patterns<br />
+            Performance Optimization<br />
+            AI-Assisted Development
+          </div>
+        </section>
+
+        <!-- PROFILES -->
+
+        <section class="side-section">
+          <h2 class="side-title">Profiles</h2>
+
+          <div class="extra">
+            <a href="https://github.com/menurhosain"> GitHub Profile </a>
+            <br />
+            <a href="https://www.linkedin.com/in/nur-hosain-00687334a">
+              LinkedIn Profile
+            </a>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </body>
+</html>
